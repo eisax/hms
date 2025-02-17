@@ -5,7 +5,6 @@
 /public/mix-manifest.json
 /storage/*.key
 /vendor
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -15,3 +14,4 @@ yarn-error.log
 public/assets/
 !public/uploads/opd_timelines
 .idea/
+config.bat
